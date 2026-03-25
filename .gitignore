@@ -1,0 +1,4 @@
+applications.csv
+data/applications.csv
+notebooks/.ipynb_checkpoints/
+__pycache__/
